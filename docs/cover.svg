@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1100 298" width="1100" height="298" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">DrawQueue — from discovery to a confirmed entry</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2="0.4"><stop stop-color="#101525"/><stop offset="1" stop-color="#1b2451"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91abff" opacity=".25"/></pattern>
+</defs>
+<rect width="1100" height="298" rx="22" fill="url(#sky)"/>
+<rect x="520" width="580" height="298" rx="22" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="54" y="65" font-size="14" letter-spacing="3" font-weight="bold" fill="#69efcb">SELF-HOSTED  /  MCP</text>
+<text x="50" y="155" font-size="78" font-weight="bold" letter-spacing="-4" fill="white">Draw<tspan fill="#85a6ff">Queue</tspan></text>
+<text x="55" y="213" fill="#ced7f7" font-size="21">One queue. One entry per campaign.</text>
+<g fill="none" stroke="#7995f4" stroke-width="2" stroke-dasharray="6 6">
+<path d="M684 78H755Q780 78 780 105V149H882M684 149H780V195Q780 220 755 220H684"/></g>
+<g fill="#28386b" stroke="#7a98ff" stroke-width="2">
+<rect x="567" y="57" width="124" height="42" rx="11"/><rect x="567" y="128" width="124" height="42" rx="11"/><rect x="567" y="199" width="124" height="42" rx="11"/></g>
+<g stroke="#b3c9ff" stroke-width="4" stroke-linecap="round"><path d="M606 78h61m-61 71h39m-39 71h51"/></g>
+<g fill="#86a4ff"><circle cx="587" cy="78" r="6"/><circle cx="587" cy="149" r="6"/><circle cx="587" cy="220" r="6"/></g>
+<g transform="rotate(8 938 149)">
+<path d="M868 60h142q12 0 12 12v60a17 17 0 0 0 0 34v60q0 12-12 12H868q-12 0-12-12v-60a17 17 0 0 0 0-34V72q0-12 12-12Z" fill="#76f1ce"/>
+<path d="M872 149h134" stroke="#228874" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M919 104l14 14 29-31" fill="none" stroke="#112c37" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="939" y="195" text-anchor="middle" fill="#112c37" font-size="15" font-weight="bold" letter-spacing="1">CONFIRMED</text>
+</g></g></svg>
